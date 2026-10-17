@@ -1,9 +1,13 @@
 [settings]
 idiomatic_version_file_enable_tools = ["node", "ruby"]
 
+[settings.ruby]
+compile = true
+
 [tools]
 elixir = "latest"
 java = "latest"
+maven = "latest"
 node = "latest"
 python = "latest"
 ruby = "latest"
