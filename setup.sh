@@ -11,21 +11,16 @@ type -p brew > /dev/null 2>&1 || (echo 'error: brew not found' && exit 1)
 # Install brew formulae and casks
 if [ "${1-}" = init ]; then
   # Output of `brew leaves | tr '\n' ' '`
-  brew install --formula act ansible ansible-lint automake awscli bash bazel \
-    bombardier cmake coreutils curl deno docker-completion e2fsprogs elixir-ls \
-    exiftool exiv2 fd ffmpeg findutils fswatch fzf geckodriver gh git gnu-sed \
-    gnu-tar go graphviz httpd hyfetch hyperfine ios-deploy jansson \
-    jorgelbg/tap/pinentry-touchid jpeg jq jwt-cli kind kubectx libidn \
-    libimobiledevice libxslt libyaml llvm mas minio-mc mise mkcert mysql nginx \
-    ninja nmap pcre ollama pdftk-java pgvector pinentry-mac postgresql@18 \
-    pygments rclone redis ripgrep rustup schemacrawler/tap/schemacrawler \
-    shellcheck tmux tree vips wabt wget xcodegen yarn yq yt-dlp zip zlib zsh
+  brew install --formula act automake awscli bash bombardier cmake coreutils \
+    curl docker-completion exiftool fd ffmpeg findutils fswatch geckodriver \
+    git gnu-sed gnu-tar go hyfetch hyperfine jorgelbg/tap/pinentry-touchid \
+    jq libyaml llvm mise mkcert mysql nginx nmap pinentry-mac postgresql@18 \
+    ripgrep rustup schemacrawler/tap/schemacrawler shellcheck tree vips yq \
+    yt-dlp zip zlib zsh
 
-  brew install --cask android-studio chromedriver docker-desktop fork \
-    git-credential-manager google-chrome handbrake-app libreoffice librewolf \
-    mullvad-vpn ngrok obs pgadmin4 proton-drive proton-pass qbittorrent \
-    qlvideo raycast signal slack spotify stolendata-mpv the-unarchiver \
-    thunderbird tunnelblick vlc whatsapp
+  brew install --cask docker-desktop fork git-credential-manager handbrake-app \
+    iina libreoffice librewolf mullvad-vpn obs pgadmin4 proton-pass puremac \
+    qbittorrent qlvideo raycast signal spotify the-unarchiver thunderbird
 fi
 
 # Replace {{VARIABLE}} with value of $VARIABLE
