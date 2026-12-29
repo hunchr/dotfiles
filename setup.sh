@@ -14,7 +14,7 @@ if [ "${1-}" = init ]; then
   brew install --formula act automake awscli bash bombardier cmake coreutils \
     curl docker-completion exiftool fd ffmpeg findutils fswatch geckodriver \
     git gnu-sed gnu-tar go hyfetch hyperfine jorgelbg/tap/pinentry-touchid \
-    jq libyaml llvm mise mkcert mysql nginx nmap pinentry-mac postgresql@18 \
+    jq libyaml llvm mise mkcert mysql nginx nmap pinentry-mac postgresql@19 \
     ripgrep rustup schemacrawler/tap/schemacrawler shellcheck tree vips yq \
     yt-dlp zip zlib zsh
 

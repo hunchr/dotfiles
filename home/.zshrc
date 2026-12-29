@@ -3,8 +3,8 @@ plugins=(fast-syntax-highlighting zsh-autocomplete)
 
 export BUN_INSTALL=~/.bun
 export CARGO_TARGET_DIR=~/.cargo/target
-export CPATH=/usr/local/include:/opt/homebrew/include:/opt/homebrew/opt/llvm/include:/opt/homebrew/opt/postgresql@18/include:$CPATH
-export CPPFLAGS='-I/opt/homebrew/opt/llvm/include -I/opt/homebrew/opt/sqlite/include -I/opt/homebrew/opt/postgresql@18/include'
+export CPATH=/usr/local/include:/opt/homebrew/include:/opt/homebrew/opt/llvm/include:/opt/homebrew/opt/postgresql@19/include:$CPATH
+export CPPFLAGS='-I/opt/homebrew/opt/llvm/include -I/opt/homebrew/opt/sqlite/include -I/opt/homebrew/opt/postgresql@19/include'
 export DISABLE_UNTRACKED_FILES_DIRTY=true
 export DISPLAY=localhost:0
 export DO_NOT_TRACK=1
@@ -13,9 +13,9 @@ export EDITOR='code --wait'
 export GPG_TTY=$(tty)
 export HOMEBREW_NO_ENV_HINTS=1
 export LANG=en_US.UTF-8
-export LDFLAGS='-L/opt/homebrew/opt/llvm/lib/c++ -L/opt/homebrew/opt/sqlite/lib -L/opt/homebrew/opt/postgresql@18/lib'
-export LIBRARY_PATH=/usr/local/lib:/opt/homebrew/lib:/opt/homebrew/opt/postgresql@18/lib:/opt/homebrew/opt/mysql@8.4/lib:$LIBRARY_PATH
-export PATH="{{PWD}}/bin:$HOME/.cargo/bin:$HOME/go/bin:/opt/homebrew/opt/llvm/bin:/opt/homebrew/opt/sqlite/bin:/opt/homebrew/opt/postgresql@18/bin:/opt/homebrew/opt/curl/bin:$HOME/.bun/bin:$PATH"
+export LDFLAGS='-L/opt/homebrew/opt/llvm/lib/c++ -L/opt/homebrew/opt/sqlite/lib -L/opt/homebrew/opt/postgresql@19/lib'
+export LIBRARY_PATH=/usr/local/lib:/opt/homebrew/lib:/opt/homebrew/opt/postgresql@19/lib:/opt/homebrew/opt/mysql@8.4/lib:$LIBRARY_PATH
+export PATH="{{PWD}}/bin:$HOME/.cargo/bin:$HOME/go/bin:/opt/homebrew/opt/llvm/bin:/opt/homebrew/opt/sqlite/bin:/opt/homebrew/opt/postgresql@19/bin:/opt/homebrew/opt/curl/bin:$HOME/.bun/bin:$PATH"
 export TZ=UTC
 export ZSH=~/.oh-my-zsh
 
